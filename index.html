@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="dark" />
 <link rel="icon" href="data:," />
-<title>Jogo de Cartas 93: online com amigos</title>
+<title>UNO: online com amigos</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
@@ -344,10 +344,10 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",system-ui,sans-serif;margin:0;line-heigh
   <section id="screen-home">
     <div class="logo93" aria-hidden="true">
       <div class="ring"></div>
-      <div class="core"><div class="num">93</div><div class="sub">CARTAS</div></div>
+      <div class="core"><div class="num">UNO</div><div class="sub">CARTAS</div></div>
     </div>
     <div>
-      <h1 class="home-title">Jogo de Cartas 93</h1>
+      <h1 class="home-title">UNO</h1>
       <p class="home-tag">Online com pessoas de verdade, de <b>2 a 6 jogadores</b>.<br>
       Combine cor, número ou símbolo e fique sem cartas primeiro!</p>
     </div>
@@ -357,7 +357,7 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",system-ui,sans-serif;margin:0;line-heigh
     <div class="panel">
       <div class="field" style="margin-bottom:0">
         <label for="input-name">Seu nome de jogador</label>
-        <input id="input-name" type="text" maxlength="14" autocomplete="nickname" placeholder="Ex.: Joseane">
+        <input id="input-name" type="text" maxlength="14" autocomplete="nickname" placeholder="Ex.: Gustavo">
       </div>
     </div>
 
@@ -395,7 +395,7 @@ h1,h2,h3{font-family:"Baloo 2","Nunito",system-ui,sans-serif;margin:0;line-heigh
     </div>
 
     <p class="net-note">Funciona entre celulares em redes diferentes (Wi-Fi ou dados móveis),
-      em qualquer distância, sem banco de dados. Quem cria a sala comanda a partida no próprio
+      em qualquer distância. Quem cria a sala comanda a partida no próprio
       aparelho e precisa ficar nela até o fim.</p>
 
     <div class="btn-row">
@@ -2080,7 +2080,7 @@ function roomInviteLink(roomId){
 }
 function inviteText(){
   const senha = Net.role === "host" ? Net.password : "(a senha que o anfitrião criou)";
-  return "Vem jogar Jogo de Cartas 93 comigo! Abra o link da sala e digite seu nome e a senha:\n" +
+  return "Vem jogar UNO comigo! Abra o link da sala e digite seu nome e a senha:\n" +
     roomInviteLink(Net.roomId) + "\n" +
     "Senha: " + senha + "\n" +
     "(Alternativa manual: abra o jogo, toque em Entrar numa sala e digite o ID " + Net.roomId +
